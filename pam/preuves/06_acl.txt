@@ -1,0 +1,9 @@
+# file: var/log/auth.log
+# owner: syslog
+# group: adm
+user::rw-
+user:auditor:r--
+group::r--
+mask::r--
+other::---
+

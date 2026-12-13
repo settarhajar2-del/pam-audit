@@ -1,0 +1,4 @@
+uid=1001(adm_sys) gid=1004(adm_sys) groups=1004(adm_sys),27(sudo)
+uid=1002(web_admin) gid=1005(web_admin) groups=1005(web_admin),1001(webadmins)
+uid=1003(db_admin) gid=1006(db_admin) groups=1006(db_admin),1002(dbadmins)
+uid=1004(auditor) gid=1007(auditor) groups=1007(auditor),1003(auditors)

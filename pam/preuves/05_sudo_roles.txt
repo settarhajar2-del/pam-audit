@@ -1,0 +1,15 @@
+Matching Defaults entries for web_admin on hajar-VMware-Virtual-Platform:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty, use_pty, logfile=/var/log/sudo.log, timestamp_timeout=5
+
+User web_admin may run the following commands on hajar-VMware-Virtual-Platform:
+    (root) /usr/bin/systemctl restart apache2, /usr/bin/systemctl status apache2
+Matching Defaults entries for db_admin on hajar-VMware-Virtual-Platform:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty, use_pty, logfile=/var/log/sudo.log, timestamp_timeout=5
+
+User db_admin may run the following commands on hajar-VMware-Virtual-Platform:
+    (root) /usr/bin/systemctl restart mariadb, /usr/bin/systemctl status mariadb
+Matching Defaults entries for auditor on hajar-VMware-Virtual-Platform:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty, use_pty, logfile=/var/log/sudo.log, timestamp_timeout=5
+
+User auditor may run the following commands on hajar-VMware-Virtual-Platform:
+    (root) /usr/bin/tail /var/log/auth.log

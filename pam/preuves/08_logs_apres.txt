@@ -1,0 +1,40 @@
+2026-12-13T00:15:01.726909+00:00 hajar-VMware-Virtual-Platform CRON[101084]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-13T00:15:01.748338+00:00 hajar-VMware-Virtual-Platform CRON[101084]: pam_unix(cron:session): session closed for user root
+2026-12-13T00:15:45.081281+00:00 hajar-VMware-Virtual-Platform sudo:    hajar : TTY=pts/0 ; PWD=/home/hajar ; USER=root ; COMMAND=/usr/bin/passwd web_admin
+2026-12-13T00:15:45.083764+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hajar(uid=1000)
+2026-12-13T00:16:01.018020+00:00 hajar-VMware-Virtual-Platform passwd[101099]: pam_unix(passwd:chauthtok): password changed for web_admin
+2026-12-13T00:16:01.022727+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session closed for user root
+2026-12-13T00:16:15.420925+00:00 hajar-VMware-Virtual-Platform sshd[101101]: pam_unix(sshd:session): session opened for user web_admin(uid=1002) by web_admin(uid=0)
+2026-12-13T00:16:15.663705+00:00 hajar-VMware-Virtual-Platform (systemd): pam_unix(systemd-user:session): session opened for user web_admin(uid=1002) by web_admin(uid=0)
+2026-12-13T00:17:01.772047+00:00 hajar-VMware-Virtual-Platform CRON[101460]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-13T00:17:01.799862+00:00 hajar-VMware-Virtual-Platform CRON[101460]: pam_unix(cron:session): session closed for user root
+2026-12-13T00:18:13.487573+00:00 hajar-VMware-Virtual-Platform sudo: web_admin : command not allowed ; TTY=pts/1 ; PWD=/home/web_admin ; USER=root ; COMMAND=/usr/bin/systemctl restart mariadb
+2026-12-13T00:18:38.896133+00:00 hajar-VMware-Virtual-Platform su: pam_unix(su-l:auth): authentication failure; logname=web_admin uid=1002 euid=0 tty=/dev/pts/1 ruser=web_admin rhost=  user=root
+2026-12-13T00:19:28.123498+00:00 hajar-VMware-Virtual-Platform su: pam_unix(su-l:auth): authentication failure; logname=web_admin uid=1002 euid=0 tty=/dev/pts/1 ruser=web_admin rhost=  user=root
+2026-12-13T00:22:16.049790+00:00 hajar-VMware-Virtual-Platform sshd[101510]: pam_unix(sshd:session): session opened for user web_admin(uid=1002) by web_admin(uid=0)
+2026-12-13T00:25:01.827401+00:00 hajar-VMware-Virtual-Platform CRON[101605]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-13T00:25:01.854951+00:00 hajar-VMware-Virtual-Platform CRON[101605]: pam_unix(cron:session): session closed for user root
+2026-12-13T00:25:35.629780+00:00 hajar-VMware-Virtual-Platform sshd[101609]: pam_unix(sshd:session): session opened for user web_admin(uid=1002) by web_admin(uid=0)
+2026-12-13T00:29:07.025338+00:00 hajar-VMware-Virtual-Platform sshd[101101]: pam_unix(sshd:session): session closed for user web_admin
+2026-12-13T00:29:07.148805+00:00 hajar-VMware-Virtual-Platform sshd[101510]: pam_unix(sshd:session): session closed for user web_admin
+2026-12-13T00:30:45.010836+00:00 hajar-VMware-Virtual-Platform gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=120) by (uid=0)
+2026-12-13T00:30:45.595827+00:00 hajar-VMware-Virtual-Platform (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=120) by gdm(uid=0)
+2026-12-13T00:32:25.213956+00:00 hajar-VMware-Virtual-Platform gdm-password]: pam_unix(gdm-password:session): session opened for user hajar(uid=1000) by hajar(uid=0)
+2026-12-13T00:32:25.450028+00:00 hajar-VMware-Virtual-Platform (systemd): pam_unix(systemd-user:session): session opened for user hajar(uid=1000) by hajar(uid=0)
+2026-12-13T00:32:48.288878+00:00 hajar-VMware-Virtual-Platform gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-12-13T00:34:10.882463+00:00 hajar-VMware-Virtual-Platform sudo:    hajar : TTY=pts/0 ; PWD=/home/hajar ; USER=root ; COMMAND=/usr/bin/apt install -y open-vm-tools open-vm-tools-desktop
+2026-12-13T00:34:10.887178+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hajar(uid=1000)
+2026-12-13T00:34:13.880345+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session closed for user root
+2026-12-13T00:34:31.287738+00:00 hajar-VMware-Virtual-Platform sudo:    hajar : TTY=pts/0 ; PWD=/home/hajar ; USER=root ; COMMAND=/usr/bin/systemctl restart open-vm-tools
+2026-12-13T00:34:31.289913+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hajar(uid=1000)
+2026-12-13T00:34:31.483922+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session closed for user root
+2026-12-13T00:35:01.693472+00:00 hajar-VMware-Virtual-Platform CRON[3685]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-13T00:35:01.712054+00:00 hajar-VMware-Virtual-Platform CRON[3685]: pam_unix(cron:session): session closed for user root
+2026-12-13T00:35:03.985781+00:00 hajar-VMware-Virtual-Platform sudo:    hajar : TTY=pts/0 ; PWD=/home/hajar ; USER=root ; COMMAND=/usr/sbin/faillock --user web_admin
+2026-12-13T00:35:03.988998+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hajar(uid=1000)
+2026-12-13T00:35:04.006035+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session closed for user root
+2026-12-13T00:35:18.203208+00:00 hajar-VMware-Virtual-Platform sudo:    hajar : TTY=pts/0 ; PWD=/home/hajar ; USER=root ; COMMAND=/usr/sbin/faillock --user web_admin --reset
+2026-12-13T00:35:18.208740+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hajar(uid=1000)
+2026-12-13T00:35:18.218607+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session closed for user root
+2026-12-13T00:35:40.386103+00:00 hajar-VMware-Virtual-Platform sudo:    hajar : TTY=pts/0 ; PWD=/home/hajar ; USER=root ; COMMAND=/usr/bin/grep -E sudo|faillock|pam_ /var/log/auth.log
+2026-12-13T00:35:40.391821+00:00 hajar-VMware-Virtual-Platform sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hajar(uid=1000)

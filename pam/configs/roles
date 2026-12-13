@@ -1,0 +1,11 @@
+Cmnd_Alias WEB  = /usr/bin/systemctl restart apache2, /usr/bin/systemctl status apache2
+Cmnd_Alias DB   = /usr/bin/systemctl restart mariadb, /usr/bin/systemctl status mariadb
+Cmnd_Alias LOGS = /usr/bin/tail /var/log/auth.log
+
+%webadmins ALL=(root) WEB
+%dbadmins  ALL=(root) DB
+%auditors  ALL=(root) LOGS
+
+Defaults use_pty
+Defaults logfile="/var/log/sudo.log"
+Defaults timestamp_timeout=5
